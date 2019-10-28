@@ -6,12 +6,12 @@ Procederemos a la clasificación de los siguientes animales según su uso en el 
 
 Animal| Tier
 ---|---
-Nutria | S
-Glotón | A
-Ratel | A
-Comadreja | A
-Tejón | B
-Turón | B
-Mofeta | C
-Hurón | C
+[Nutria](Nutria) | S
+[Glotón](Glotón) | A
+[Ratel](Ratel) | A
+[Comadreja](Comadreja)| A
+[Tejón](Tejón)| B
+[Turón](Turón)| B
+[Mofeta](Mofeta)| C
+[Hurón](Hurón)| C
 
