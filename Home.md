@@ -1,8 +1,17 @@
-# The final Huroncitos
+# Los mustélidos están OP?
 
-[HuronperretesXXX](https://es.wikipedia.org/wiki/Mustela_putorius_furo)
+[Que es un mustelido?](https://es.wikipedia.org/wiki/Mustelidae)
 
-Elemento | Valor
+Procederemos a la clasificación de los siguientes animales según su uso en el RPG Tierra y que tan efectivos sean en sus servidores.
+
+Animal| Tier
 ---|---
-Nombre| Furro
-Apellido| Super
+Nutria | S
+Glotón | A
+Ratel | A
+Comadreja | A
+Tejón | B
+Turón | B
+Mofeta | C
+Hurón | C
+
