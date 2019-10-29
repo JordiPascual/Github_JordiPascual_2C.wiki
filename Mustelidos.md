@@ -6,6 +6,8 @@ Son pequeños mamíferos carnívoros que por lo general tienen una piel muy resi
 
 Procederemos a la clasificación de los siguientes animales según su uso en el RPG Tierra y que tan efectivos sean en sus servidores.
 
+![logotipo]()
+
 Animal| Tier
 ---|---
 [Nutria](Nutria) | S
