@@ -12,6 +12,5 @@ Animal| Tier
 [Comadreja](Comadreja)| A
 [Tejón](Tejón)| B
 [Turón](Turón)| B
-[Mofeta](Mofeta)| C
 [Hurón](Hurón)| C
 
