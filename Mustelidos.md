@@ -13,6 +13,6 @@ Animal| Tier
 [Ratel](Ratel) | A
 [Comadreja](Comadreja)| A
 [Tejón](Tejón)| B
-[Turón](Turón)| C
+[Turón](Hurón)| C
 [Hurón](Hurón)| C
 
