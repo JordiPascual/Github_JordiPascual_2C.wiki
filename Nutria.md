@@ -18,4 +18,4 @@ Defensa|6
 Velocidad|9
 Habilidades| Herrería nivel:1 / Mente colmena 
 
-![logotipo](https://github.com/JordiPascual/Github_JordiPascual_2C/blob/master/ejemplar-nutria-rio-ciudad-real-1561217422483.jpg)
+![logotipo](https://github.com/JordiPascual/Github_JordiPascual_2C/blob/master/cuanto-viven-nutrias.jpg)
