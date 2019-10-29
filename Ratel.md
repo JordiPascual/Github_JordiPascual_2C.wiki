@@ -19,3 +19,5 @@ Habilidades| piel gruesa / huesos de acero / intimidar / glándulas de hedor / i
 -La única debilidad del ratel es el tipo volador y por falta de inmunidad al daño por caida.
 
 -Los jugadores de ratel son jugadores tryhards que disfruntan haciendo lo que quieren confiando en sus defensas.
+
+![logotipo](https://github.com/JordiPascual/Github_JordiPascual_2C/blob/master/FOREIGN201412110919000401068003209.jpg)
