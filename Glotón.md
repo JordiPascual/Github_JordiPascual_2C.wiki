@@ -20,4 +20,4 @@ Habilidades| piel gruesa / intimidar / pelaje espeso / gran olfato
 
 -Los glotones son la clásica clase guerrero con buenos stats en ataque y defensa y su clásica habilidad de fear.
 
-![logotipo]()
+![logotipo](https://github.com/JordiPascual/Github_JordiPascual_2C/blob/master/GLOTON%20GULO%20GULO.jpg)
