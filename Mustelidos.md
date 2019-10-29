@@ -2,6 +2,8 @@
 
 [Que es un mustelido?](https://es.wikipedia.org/wiki/Mustelidae)
 
+Son pequeños mamíferos carnívoros que por lo general tienen una piel muy resistente, uñas y dientes afilados, junto a un cuerpo muy flexible.
+
 Procederemos a la clasificación de los siguientes animales según su uso en el RPG Tierra y que tan efectivos sean en sus servidores.
 
 Animal| Tier
