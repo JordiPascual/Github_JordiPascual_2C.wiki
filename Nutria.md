@@ -6,6 +6,8 @@
 
 -Personajes muy versátiles tanto de agua dulce como salada.
 
+-Al vivir en el agua pierden su debilidad al tipo volador.
+
 -Stats balanceados pero destacan por sus habilidades.
 
 -Las nutrias son jugadas por jugadores socializers, debido a su trabajo en equipo los jugadores de builds con mejores stats no pueden hacerles frente.
